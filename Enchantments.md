@@ -6,7 +6,7 @@ As such, here's the list of all enchantment weights, that you can easily look up
 
 Gear of diamond tier and below have a capacity of 3.
 
-Gear of netherite level has a capacity of 2.
+Gear of netherite tier has a capacity of 2.
 
 Gear of magical nature, such as robes and staves, has a capacity of 4.
 
