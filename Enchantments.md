@@ -5,8 +5,11 @@ This page was created, because the way it is currently set up, I can't restrict 
 As such, here's the list of all enchantment weights, that you can easily look up, before applying to a tool. Note: using an anvil in order to apply enchantments will show you exactly how much weight an enchantment is going to add, which enchantment it would replace if you are going over the limit, etc.
 
 Gear of diamond tier and below have a capacity of 3.
+
 Gear of netherite level has a capacity of 2.
+
 Gear of magical nature, such as robes and staves, has a capacity of 4.
+
 Gear of anything more powerful, than netherite, such as dragon scale and bedrock, has a capacity of 1.5.
 
 ```
