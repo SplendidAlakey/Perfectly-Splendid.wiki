@@ -1,0 +1,1 @@
+This wiki will go over some of the most notable changes in the pack, that may not be obvious at first or not observable at all.
