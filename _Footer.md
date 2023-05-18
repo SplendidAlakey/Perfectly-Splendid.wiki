@@ -1,3 +1,0 @@
-Enchantments have been completely overhauled. All gear has a limited enchantment capacity and all enchantments have weight. E.g., if an item has a capacity of 2, that means it can fit 2 enchantments, that each weigh 1, or 4 enchantments that each weigh 0.5. Any combination is possible, therefore, you are only limited by the maximum cap.
-
-For a detailed list of enchantment weights see this page: https://github.com/SplendidAlakey/Perfectly-Splendid/wiki/Enchantments
