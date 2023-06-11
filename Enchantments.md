@@ -1,6 +1,6 @@
 ## Overview
 
-Enchantments have been completely overhauled in Perfectly Splendid Update 11. The most important change comes from Strategic Enchantments, which limits all tools and gear to certain amount of enchantment points it can hold and assigning each enchantment with said points. For example, a diamond sword can hold 3 points worth of enchantments, so it can hold either Unbreaking (1) + Sharpness (2) or Unbreaking (1) + Silk Touch (1) + Efficiency (1). In general, that means, that most tools and gear can have only 2 enchantments on average, but, depending on enchantments you choose, it can be up to 8 enchantments total on a single piece of gear or tool.
+Enchantments have been completely overhauled in Perfectly Splendid Update 11. The most important change comes from Strategic Enchantments, which limits all tools and gear to certain amount of enchantment points it can hold and assigning each enchantment with said points. For example, a diamond sword can hold 3 points worth of enchantments, so it can hold either Unbreaking (1) + Sharpness (2) or Unbreaking (1) + Silk Touch (1) + Efficiency (1). In general, that means, that most tools and gear can have only 2 enchantments on average, but, depending on enchantments you choose, it can be up to 8 enchantments total on a single piece of gear or tool. Curses can extend your item's enchantability, but are incompatible with each other.
 
 This page was created, because the way it is currently set up, I can't restrict you from applying more enchantments to your tools, than you actually can, if you decide to use the enchanting table. If you attempt to put on more, than you are allowed to, you will simply waste your levels.
 
@@ -15,6 +15,8 @@ Gear of netherite tier has a capacity of 2.
 Gear of magical nature, such as robes and staves, has a capacity of 4.
 
 Gear of anything more powerful, than netherite, such as dragon scale and bedrock, has a capacity of 1.5.
+
+All knives have a capacity of 3, regardless of the material.
 
 ## Enchantment weights
 
@@ -35,6 +37,9 @@ Combat Roll : Longfooted : 0,5,
 Combat Roll : Multi Roll : 0,5,
 Create : Capacity : 0,5,
 Create : Potato Recovery  : 0,5,
+Curses : Curse of Fragility : -2,
+Curses : Curse of Instability : -1,
+Curses : Curse of Poverty : -1,
 Enchancement : Amphibious : 1,
 Enchancement : Beheading : 0,5,
 Enchancement : Berserk : 0,5,
@@ -63,6 +68,16 @@ Enchancement : Veil : 0,5,
 Enchancement : Warp : 1,
 EnchantedShulkers : Refill : 1,
 EnchantedShulkers : Siphon : 1,
+Extra Enchantments and Curses : Curse of Blindness: -2,
+Extra Enchantments and Curses : Electrified : 1,
+Extra Enchantments and Curses : Electrifying Shot : 1,
+Extra Enchantments and Curses : Curse of Nausea : -1.5,
+Extra Enchantments and Curses : Curse of Slowness : -2,
+Extra Enchantments and Curses : Supercharge : 1.5,
+Extra Enchantments and Curses : Curse of Undead : -1,
+Extra Enchantments and Curses : Curse of Weakness : -1.5,
+Extra Enchantments and Curses : Curse of Withering : -1,
+Extra Enchantments and Curses : Curse of Zeus : -0.5,
 Go Fish : Deepfry : 0,5,
 Lava Walker : Lava Walker : 0,5,
 MC Dungeons Armors : Cowardice : 0,5,
@@ -94,7 +109,7 @@ MC Dungeons Weapons : Shockwave : 0,5,
 MC Dungeons Weapons : Soul Siphon : 0,5,
 MC Dungeons Weapons : Wild Rage : 0,5,
 Minecraft : Bane of Arthopods : 1,
-Minecraft : Binding Curse : -1,
+Minecraft : Curse of the Binding : -1,
 Minecraft : Blast Protection : 1,
 Minecraft : Channeling : 1,
 Minecraft : Efficiency : 1,
@@ -129,7 +144,7 @@ Minecraft : Sweeping : 0,5,
 Minecraft : Swift Sneak : 0,5,
 Minecraft : Thorns : 0,5,
 Minecraft : Unbreaking : 1,
-Minecraft : Vanishing Curse : -2,
+Minecraft : Curse of Vanishing: -2,
 Mining Dimensions : Returning : 1.5,
 Spectrum : Big Catch : 0,5,
 Spectrum : Clovers_favor : 0,5,
@@ -157,5 +172,13 @@ The Bumblezone : Potent Poison" : 1,
 Warden Loot : Warden's Bane : 1,
 You're In Grave Danger : Soulbound : 1.5
 ```
+
+## Enchanting power
+
+Enchanting power is simply not a thing, as every enchantment only has 1 level and is based on the most powerful version of said enchantment.
+
+However, you can still decorate your enchanting room however you like to get the flying particles:
+
+TODO pictures
 
 All of this is highly opinionated and is subject to change.
