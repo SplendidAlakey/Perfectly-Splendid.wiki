@@ -177,8 +177,6 @@ You're In Grave Danger : Soulbound : 1.5
 
 Enchanting power is simply not a thing, as every enchantment only has 1 level and is based on the most powerful version of said enchantment.
 
-However, you can still decorate your enchanting room however you like to get the flying particles:
-
-TODO pictures
+However, you can still decorate your enchanting room however you like to get the flying particles.
 
 All of this is highly opinionated and is subject to change.
